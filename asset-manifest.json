@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/Rolex/static/css/main.717a7d22.css",
+    "main.js": "/Rolex/static/js/main.bac251ec.js",
+    "static/js/453.d697057a.chunk.js": "/Rolex/static/js/453.d697057a.chunk.js",
+    "static/media/Video.mp4": "/Rolex/static/media/Video.36b03a1b90eb4c83eb4e.mp4",
+    "static/media/Rolex3.png": "/Rolex/static/media/Rolex3.3fe657e176fa975fd4c0.png",
+    "static/media/Rolex2.png": "/Rolex/static/media/Rolex2.f100a6383542455539f6.png",
+    "static/media/Rolex4.png": "/Rolex/static/media/Rolex4.24a730e3722cf808678c.png",
+    "static/media/Rolex1.png": "/Rolex/static/media/Rolex1.ff4b7d5a9b8f0e292b5a.png",
+    "static/media/logo.svg": "/Rolex/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "static/media/Vector (1).svg": "/Rolex/static/media/Vector (1).31d9ec5f5f3e323d2140230bfd0c2e6b.svg",
+    "index.html": "/Rolex/index.html",
+    "main.717a7d22.css.map": "/Rolex/static/css/main.717a7d22.css.map",
+    "main.bac251ec.js.map": "/Rolex/static/js/main.bac251ec.js.map",
+    "453.d697057a.chunk.js.map": "/Rolex/static/js/453.d697057a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.717a7d22.css",
+    "static/js/main.bac251ec.js"
+  ]
+}
