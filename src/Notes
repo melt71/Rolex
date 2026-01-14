@@ -1,0 +1,102 @@
+        <div id="page7">
+          <div className="Card"> 
+  <TiltedCard
+  imageSrc={Frame16}
+  altText="Kendrick Lamar - GNX Album Cover"
+  captionText="Oystersteel"
+  containerHeight="300px"
+  containerWidth="300px"
+  imageHeight="300px"
+  imageWidth="300px"
+  rotateAmplitude={12}
+  scaleOnHover={1.2}
+  showMobileWarning={false}
+  showTooltip={false}
+  displayOverlayContent={true}
+  overlayContent={
+    <div>
+    <p className="tilted-card-demo-text1">
+      Oystersteel
+    </p>
+    <Icon/>
+    </div>
+  }
+/>
+<TiltedCard
+  imageSrc={Frame17}
+  altText="Kendrick Lamar - GNX Album Cover"
+  captionText="Oystersteel and yellow gold"
+  containerHeight="300px"
+  containerWidth="300px"
+  imageHeight="300px"
+  imageWidth="300px"
+  rotateAmplitude={12}
+  scaleOnHover={1.2}
+  showMobileWarning={false}
+  showTooltip={false}
+  displayOverlayContent={true}
+  overlayContent={
+    <div>
+    <p className="tilted-card-demo-text2">
+      Oystersteel and yellow gold
+    </p>
+    <Icon/>
+    </div>
+  }
+/>
+<TiltedCard
+  imageSrc={Frame18}
+  altText="Kendrick Lamar - GNX Album Cover"
+  captionText="Oystersteel and yellow gold"
+  containerHeight="300px"
+  containerWidth="300px"
+  imageHeight="300px"
+  imageWidth="300px"
+  rotateAmplitude={12}
+  scaleOnHover={1.2}
+  showMobileWarning={false}
+  showTooltip={false}
+  displayOverlayContent={true}
+  overlayContent={
+    <div>
+    <p className="tilted-card-demo-text3">
+      Oystersteel and yellow gold
+    </p>
+    <Icon/>
+    </div>
+  }
+/>
+<TiltedCard
+  imageSrc={Frame19}
+  altText="Kendrick Lamar - GNX Album Cover"
+  captionText="Oystersteel"
+  containerHeight="300px"
+  containerWidth="300px"
+  imageHeight="300px"
+  imageWidth="300px"
+  rotateAmplitude={12}
+  scaleOnHover={1.2}
+  showMobileWarning={false}
+  showTooltip={false}
+  displayOverlayContent={true}
+  overlayContent={
+    <div>
+    <p className="tilted-card-demo-text4">
+      Oystersteel
+    </p>
+    <Icon/>
+    </div>
+  }
+/>
+</div>
+</div>
+
+          scrollTrigger: {
+    trigger: '.text',
+    start: 'top 40%',
+    end: 'top 20%',
+    scrub: true,
+    markers: true,
+    pin: false,
+    scroller: mainRef.current,
+  }
